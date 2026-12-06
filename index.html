@@ -1,1057 +1,904 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script>
-emailjs.init({
-    publicKey: "OlH3Z2-hCt9ChZMrQ"
-});
-</script>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aison Cabusay — Java Developer & Software Engineer. Java Spring Boot, VB.NET, SQL Server, AWS, Power Platform, API troubleshooting and automation.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Aison Cabusay | Java Developer & Software Engineer">
+<meta property="og:description" content="Enterprise Java Spring Boot developer with experience in manufacturing systems, automation, and production support in the Philippines and Japan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aisoncabusay.github.io/aisoncabusay/images/avatar.jpg">
+<title>Aison Cabusay | Java Developer &amp; Software Engineer</title>
 
-<title>Aison Cabusay | Professional Portfolio</title>
-<link rel="stylesheet" href="css/style.css"/>
+<!-- TikTok Pixel Code Start (placed after meta/title so it loads cleanly) -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DA1LN13C77U6N6ARRD00');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
 
-<!-- FONT AWESOME -->
+<!-- EmailJS (kept, with Subresource Integrity) -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+        integrity="sha384-SALc35EccAf6RzGw4iNsyj7kTPr33K7RoGzYu+7heZhT8s0GZouafRiCg1qy44AS"
+        crossorigin="anonymous"></script>
+<script>
+emailjs.init({ publicKey: "kDpwEkWZ68U9kpOUE" });
+</script>
+
+<!-- FONT AWESOME (with Subresource Integrity) -->
 <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g"
+crossorigin="anonymous"/>
 
-<!-- GOOGLE FONT -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 
+<style>
+:root{
+  --bg:#0b0f17; --bg2:#0d1420; --card:#111a2b; --card2:#0f1727;
+  --line:rgba(120,160,220,.14);
+  --text:#e8eef7; --muted:#9db1c9;
+  --java:#f89820; --java2:#ff6b35; --jblue:#5382a1; --accent:#38bdf8;
+  --grad:linear-gradient(92deg,#f89820,#ff6b35 55%,#e76f00);
+  --radius:16px;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Poppins',system-ui,sans-serif;overflow-x:hidden;line-height:1.65}
+::selection{background:var(--java);color:#14100a}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.mono{font-family:'JetBrains Mono',monospace}
+
+/* animated background glow */
+.bg-glow{position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(700px 420px at 12% -5%,rgba(248,152,32,.14),transparent 60%),
+  radial-gradient(800px 500px at 88% 8%,rgba(56,189,248,.10),transparent 60%),
+  radial-gradient(900px 600px at 50% 110%,rgba(83,130,161,.12),transparent 60%),var(--bg)}
+.bg-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(rgba(120,160,220,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,220,.05) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);
+          mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+
+/* scroll progress */
+#progressBar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:1200;transition:width .1s linear}
+
+/* ============ NAVBAR ============ */
+nav{position:fixed;top:0;left:0;right:0;z-index:1100;transition:background .3s,box-shadow .3s,padding .3s;
+  background:rgba(11,15,23,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(11,15,23,.92);border-bottom-color:var(--line);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.nav-container{max-width:1180px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:700;font-size:1.02rem;letter-spacing:.2px;display:flex;align-items:center;gap:10px}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.logo small{display:block;font-weight:400;font-size:.72rem;color:var(--muted)}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{padding:8px 14px;border-radius:999px;font-size:.9rem;color:var(--muted);transition:.25s;position:relative}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.nav-links a.active{color:#14100a;background:var(--grad);font-weight:600}
+#navToggle{display:none;background:none;border:1px solid var(--line);color:var(--text);width:42px;height:42px;border-radius:10px;font-size:1.05rem;cursor:pointer}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.3s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--grad);color:#171106;box-shadow:0 10px 26px rgba(248,152,32,.28)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(248,152,32,.4)}
+.btn-outline{border-color:rgba(248,152,32,.55);color:#ffb35c;background:rgba(248,152,32,.05)}
+.btn-outline:hover{background:rgba(248,152,32,.14);transform:translateY(-3px)}
+
+/* ============ HERO ============ */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 22px 70px;position:relative}
+.hero-container{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center;width:100%}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(248,152,32,.4);color:#ffb35c;background:rgba(248,152,32,.07);
+  padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:500;margin-bottom:20px}
+.hero h1{font-size:4.1rem;line-height:1.08;font-weight:800;letter-spacing:-.5px}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.typed-line{font-family:'JetBrains Mono',monospace;font-size:1.3rem;color:var(--accent);margin:16px 0 6px;min-height:1.6em}
+.typed-line .caret{display:inline-block;width:9px;height:1.15em;background:var(--java);vertical-align:text-bottom;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:600px;margin-top:10px}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-stats{display:flex;gap:38px;margin-top:42px;flex-wrap:wrap}
+.stat .num{font-size:1.7rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .lbl{font-size:.8rem;color:var(--muted);letter-spacing:.4px;text-transform:uppercase}
+
+.hero-side{display:flex;flex-direction:column;gap:20px;align-items:center}
+.avatar-ring{position:relative;width:230px;height:230px}
+.avatar-ring::before{content:"";position:absolute;inset:-9px;border-radius:50%;
+  background:conic-gradient(from 0deg,#f89820,#38bdf8,#5382a1,#f89820);animation:spin 7s linear infinite;opacity:.9}
+.avatar-ring::after{content:"";position:absolute;inset:-3px;border-radius:50%;background:var(--bg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.avatar-ring img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.code-window{width:100%;max-width:430px;background:#0a0e16;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.code-head{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#101827;border-bottom:1px solid var(--line)}
+.code-head i{width:11px;height:11px;border-radius:50%;display:block}
+.code-head .r{background:#ff5f57}.code-head .y{background:#febc2e}.code-head .g{background:#28c840}
+.code-head span{margin-left:8px;font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--muted)}
+.code-body{padding:16px 18px;font-family:'JetBrains Mono',monospace;font-size:.8rem;line-height:1.75;white-space:pre;overflow-x:auto;color:#c9d6e8}
+.tok-k{color:#ff7a93}.tok-t{color:#7ee0ff}.tok-s{color:#ffd479}.tok-f{color:#a5e075}.tok-c{color:#5c7089;font-style:italic}
+
+/* ============ FEATURED WEBSITE SHOWCASE ============ */
+.showcase{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.showcase-text .kicker{font-family:'JetBrains Mono',monospace;color:var(--java);font-size:.85rem;letter-spacing:1px}
+.showcase-text h2{font-size:2.3rem;font-weight:800;margin:10px 0 12px;line-height:1.15}
+.showcase-text h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.showcase-text p{color:var(--muted);margin-bottom:16px}
+.showcase-list{list-style:none;margin:0 0 26px;display:grid;gap:10px}
+.showcase-list li{display:flex;gap:11px;align-items:flex-start;color:var(--text);font-size:.95rem}
+.showcase-list li i{color:var(--java);margin-top:4px}
+.browser{background:#0a0e16;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:.4s}
+.browser:hover{transform:translateY(-6px);border-color:rgba(248,152,32,.5)}
+.browser-head{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#101827;border-bottom:1px solid var(--line)}
+.browser-head i{width:11px;height:11px;border-radius:50%;display:block}
+.browser-head .r{background:#ff5f57}.browser-head .y{background:#febc2e}.browser-head .g{background:#28c840}
+.url-pill{flex:1;margin-left:10px;background:#0a0e16;border:1px solid var(--line);border-radius:999px;padding:5px 14px;
+  font-family:'JetBrains Mono',monospace;font-size:.74rem;color:#7ee0ff;display:flex;align-items:center;gap:8px;overflow:hidden;white-space:nowrap}
+.url-pill i{color:#22c55e;font-size:.62rem}
+.site-frame{width:100%;height:440px;border:0;display:block;background:#fff}
+.frame-note{padding:11px 16px;font-size:.8rem;color:var(--muted);background:#101827;border-top:1px solid var(--line)}
+.frame-note a{color:#ffb35c;font-weight:600}
+.frame-note a:hover{text-decoration:underline}
+.browser-body{padding:30px 28px 34px;background:
+  radial-gradient(420px 200px at 15% 0%,rgba(248,152,32,.14),transparent 60%),
+  radial-gradient(420px 220px at 90% 20%,rgba(56,189,248,.1),transparent 60%),#0b1120}
+.mini-logo{font-weight:800;font-size:1.05rem;letter-spacing:.3px}
+.mini-logo span{color:var(--java)}
+.mini-hero{font-size:1.55rem;font-weight:800;line-height:1.25;margin:16px 0 8px}
+.mini-hero span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mini-sub{color:var(--muted);font-size:.88rem;max-width:420px}
+.mini-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.mini-tile{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:12px;padding:13px 12px;font-size:.78rem;font-weight:600}
+.mini-tile i{display:block;color:var(--java);font-size:1.05rem;margin-bottom:7px}
+.mini-tile small{display:block;color:var(--muted);font-weight:400;margin-top:3px;font-size:.7rem}
+@media (max-width:980px){ .showcase{grid-template-columns:1fr} .showcase-text h2{font-size:1.9rem} }
+
+/* ============ SECTIONS ============ */
+.section{padding:96px 22px;position:relative}
+.section.alt{background:linear-gradient(180deg,transparent,rgba(83,130,161,.05),transparent)}
+.wrap{max-width:1180px;margin:0 auto}
+.section-title{text-align:center;max-width:680px;margin:0 auto 54px}
+.section-title .kicker{font-family:'JetBrains Mono',monospace;color:var(--java);font-size:.85rem;letter-spacing:1px}
+.section-title h2{font-size:2.5rem;font-weight:800;margin:8px 0 10px}
+.section-title h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-title p{color:var(--muted)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+/* ============ SKILLS ============ */
+.skills-container{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.skill-card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;transition:.35s}
+.skill-card:hover{transform:translateY(-6px);border-color:rgba(248,152,32,.45);box-shadow:var(--shadow)}
+.skill-card h3{font-size:1.08rem;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.skill-card h3 i{color:var(--java)}
+.skill-item{margin-bottom:16px}
+.skill-info{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:7px}
+.skill-info .pct{font-family:'JetBrains Mono',monospace;color:#ffb35c}
+.skill-bar{height:8px;background:rgba(255,255,255,.07);border-radius:99px;overflow:hidden}
+.skill-progress{height:100%;width:0;border-radius:99px;background:var(--grad);transition:width 1.3s cubic-bezier(.22,.8,.3,1)}
+
+/* ============ TIMELINE ============ */
+.timeline{max-width:860px;margin:0 auto;position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--java),var(--jblue),transparent)}
+.timeline-card{position:relative;background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-bottom:20px;transition:.35s}
+.timeline-card:hover{transform:translateX(6px);border-color:rgba(248,152,32,.45)}
+.timeline-card::before{content:"";position:absolute;left:-27px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--java);box-shadow:0 0 0 4px rgba(248,152,32,.18)}
+.timeline-date{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.78rem;color:#ffb35c;background:rgba(248,152,32,.1);border:1px solid rgba(248,152,32,.35);padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.timeline-card h3{font-size:1.12rem}
+.timeline-card h4{color:var(--accent);font-weight:500;font-size:.95rem;margin:2px 0 8px}
+.timeline-card p{color:var(--muted);font-size:.93rem}
+
+/* ============ PROJECTS ============ */
+.filter-bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.filter-btn{padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:500;cursor:pointer;transition:.25s}
+.filter-btn:hover{color:#fff;border-color:rgba(248,152,32,.5)}
+.filter-btn.active{background:var(--grad);color:#171106;font-weight:600;border-color:transparent}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project-card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.35s;display:flex;flex-direction:column}
+.project-card:hover{transform:translateY(-7px);border-color:rgba(248,152,32,.5);box-shadow:var(--shadow)}
+.project-card.hide{display:none}
+.project-image{height:180px;overflow:hidden;background:#0a0e16}
+.project-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.project-card:hover .project-image img{transform:scale(1.08)}
+.project-icon{height:180px;display:flex;align-items:center;justify-content:center;font-size:3.4rem;color:var(--java);
+  background:radial-gradient(300px 160px at 50% 40%,rgba(248,152,32,.16),transparent 70%),#0a0e16}
+.project-content{padding:22px;flex:1}
+.project-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.project-tags span{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.3px;color:#ffb35c;background:rgba(248,152,32,.09);border:1px solid rgba(248,152,32,.3);padding:3px 10px;border-radius:999px}
+.project-content h3{font-size:1.05rem;margin-bottom:7px}
+.project-content p{color:var(--muted);font-size:.9rem}
+
+/* ============ CONTACT ============ */
+.contact-box{max-width:860px;margin:0 auto;background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:22px;padding:44px 40px;box-shadow:var(--shadow)}
+.contact-box h2{font-size:1.7rem;margin-bottom:8px}
+.contact-box>p{color:var(--muted);margin-bottom:24px}
+.contact-info{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.contact-info .ci{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid var(--line);padding:11px 18px;border-radius:12px;font-size:.92rem}
+.contact-info .ci i{color:var(--java)}
+.copy-btn{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.85rem;padding:4px}
+.copy-btn:hover{color:#ffb35c}
+form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.input-group{margin-bottom:14px;position:relative}
+.input-group label{display:block;font-size:.83rem;color:var(--muted);margin-bottom:6px;font-weight:500}
+.input-group input,.input-group textarea{width:100%;background:#0a0e16;border:1px solid var(--line);border-radius:12px;color:var(--text);
+  padding:13px 15px;font-family:'Poppins',sans-serif;font-size:.95rem;transition:.25s;resize:vertical}
+.input-group input:focus,.input-group textarea:focus{outline:none;border-color:var(--java);box-shadow:0 0 0 3px rgba(248,152,32,.18)}
+.char-count{position:absolute;right:4px;bottom:-18px;font-size:.72rem;color:var(--muted);font-family:'JetBrains Mono',monospace}
+.hp-field{position:absolute;left:-9999px;top:-9999px;opacity:0;height:0;width:0;overflow:hidden}
+#status{margin-top:16px;font-size:.93rem;min-height:1.4em}
+#status.ok{color:#4ade80}#status.err{color:#f87171}
+#sendBtn[disabled]{opacity:.65;cursor:wait;transform:none}
+
+/* ============ FOOTER / MISC ============ */
+footer{border-top:1px solid var(--line);padding:28px 22px;text-align:center;color:var(--muted);font-size:.88rem}
+footer .mono{color:#ffb35c}
+#toTop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--grad);color:#171106;
+  font-size:1rem;cursor:pointer;box-shadow:0 12px 26px rgba(248,152,32,.35);opacity:0;pointer-events:none;transition:.3s;z-index:1000}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:980px){
+  .hero-container{grid-template-columns:1fr;text-align:center}
+  .hero p.lead{margin-left:auto;margin-right:auto}
+  .hero-buttons,.hero-stats{justify-content:center}
+  .skills-container,.projects-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  .hero h1{font-size:2.6rem}
+  .section-title h2{font-size:1.9rem}
+  .typed-line{font-size:1.05rem}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;padding:14px 18px 18px;
+    background:rgba(11,15,23,.97);border-bottom:1px solid var(--line);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 16px}
+  #navToggle{display:block}
+  .skills-container,.projects-grid,form .row2{grid-template-columns:1fr}
+  .contact-box{padding:32px 22px}
+  .hero{padding-top:110px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+</style>
 </head>
 
 <body>
+<div class="bg-glow"></div>
+<div class="bg-grid"></div>
+<div id="progressBar"></div>
 
-<!-- =========================================
- NAVBAR
-========================================= -->
-
-<nav>
-
-<div class="nav-container">
-
-<div class="logo">
-Software Engineer | Open to Work
-<!--Sr. Advisor II, Technical Support-->
-</div>
-
-<div class="nav-links">
-<a href="#home">Home</a>
-<a href="#skills">Skills</a>
-<a href="#experience">Work Experience</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
-
-</div>
-
+<!-- ================= NAVBAR ================= -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a class="logo" href="#home">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>Aison Cabusay</b><small>Software Engineer | Open to Work</small></span>
+    </a>
+    <button id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#website">My Website</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
 </nav>
 
-<!-- =========================================
- HERO
-========================================= -->
-
+<!-- ================= HERO ================= -->
 <section class="hero" id="home">
+  <div class="hero-container">
+    <div class="hero-text">
+      <div class="hero-badge"><i class="fab fa-java"></i> Java Developer — Philippines &amp; Japan experience</div>
+      <h1>Aison <span>Cabusay</span></h1>
+      <div class="typed-line"><span id="typed"></span><span class="caret"></span></div>
+      <p class="lead">
+        Experienced IT professional with expertise in software development, technical support, API troubleshooting, automation, and cloud technologies. Skilled in Java Spring Boot, VB.NET, SQL Server, AWS, Power Platform, and digital advertising technologies including Meta Pixel and Conversions API. Passionate about solving complex technical problems, improving business processes through automation, and delivering high-quality customer solutions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        <a href="#projects" class="btn btn-outline"><i class="fas fa-code"></i> View Projects</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num"><span class="counter" data-target="9">0</span>+</div><div class="lbl">Years in IT</div></div>
+        <div class="stat"><div class="num"><span class="counter" data-target="12">0</span>+</div><div class="lbl">Systems Built</div></div>
+        <div class="stat"><div class="num"><span class="counter" data-target="15">0</span>+</div><div class="lbl">Technologies</div></div>
+      </div>
+    </div>
 
-<div class="hero-container">
+    <div class="hero-side">
+      <div class="avatar-ring">
+        <img src="https://aisoncabusay.github.io/aisoncabusay/images/avatar.jpg" alt="Aison Cabusay" loading="eager">
+      </div>
+      <div class="code-window" aria-hidden="true">
+        <div class="code-head"><i class="r"></i><i class="y"></i><i class="g"></i><span>Developer.java</span></div>
+        <div class="code-body"><span class="tok-k">public class</span> <span class="tok-t">Developer</span> {
+  String name = <span class="tok-s">"Aison Cabusay"</span>;
+  String[] stack = {<span class="tok-s">"Java"</span>, <span class="tok-s">"Spring Boot"</span>,
+                    <span class="tok-s">"SQL"</span>, <span class="tok-s">"AWS"</span>};
 
-<div class="hero-text">
-
-<h1>
-Aison <span>Cabusay</span>
-</h1>
-
-<p>
-Experienced IT professional with expertise in software development, technical support, API troubleshooting, automation, and cloud technologies. Skilled in Java Spring Boot, VB.NET, SQL Server, AWS, Power Platform, and digital advertising technologies including Meta Pixel and Conversions API. Passionate about solving complex technical problems, improving business processes through automation, and delivering high-quality customer solutions.
-</p>
-
-<div class="hero-buttons">
-
-<a href="#" class="btn btn-primary">
-Download Resume
-</a>
-
-<a href="#contact" class="btn btn-outline" >
-Hire Me
-</a>
-
-</div>
-
-</div>
-
-<div class="hero-image">
-<img src="images/avatar.jpg" alt="Aison Cabusay">
-</div>
-
-</div>
-
+  <span class="tok-t">boolean</span> <span class="tok-f">solve</span>(Problem p) {
+    <span class="tok-k">return</span> build(p)
+      .automate()
+      .deliver(); <span class="tok-c">// on time</span>
+  }
+}</div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- ================= FEATURED WEBSITE ================= -->
+<section class="section" id="website" style="padding-top:30px">
+  <div class="wrap">
+    <div class="showcase">
+      <div class="showcase-text reveal">
+        <div class="kicker">// featured website</div>
+        <h2>ASCJC <span>Technology</span></h2>
+        <p>
+          My own company website and business platform — designed, built, and maintained by me. It runs my client booking system, customer accounts, a business hub, and my product showcase for smart systems and NFC digital ID cards.
+        </p>
+        <ul class="showcase-list">
+          <li><i class="fas fa-circle-check"></i> Custom websites &amp; business systems for Filipino businesses</li>
+          <li><i class="fas fa-circle-check"></i> Personalized NFC digital ID cards — tap to share contacts</li>
+          <li><i class="fas fa-circle-check"></i> Online booking, customer accounts &amp; a full admin business hub</li>
+        </ul>
+        <a href="https://ascjctechnology-ph.wasmer.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="visitSiteBtn">
+          <i class="fas fa-globe"></i> Visit Website
+        </a>
+      </div>
 
+      <div class="browser reveal d1">
+        <div class="browser-head"><i class="r"></i><i class="y"></i><i class="g"></i>
+          <span class="url-pill"><i class="fas fa-lock"></i> ascjctechnology-ph.wasmer.app</span>
+        </div>
+        <iframe class="site-frame" src="https://ascjctechnology-ph.wasmer.app/" title="ASCJC Technology — live website"
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+        <div class="frame-note">Live preview — the actual website, running inside this frame. <a href="https://ascjctechnology-ph.wasmer.app/" target="_blank" rel="noopener noreferrer">Open full site <i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-
-
-<!-- =========================================
-SKILLS SECTION
-========================================= -->
-
+<!-- ================= SKILLS ================= -->
 <section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <div class="kicker">// what I work with</div>
+      <h2>Skills &amp; <span>Expertise</span></h2>
+      <p>Software development, cloud technologies, automation, digital advertising support, and professional competencies.</p>
+    </div>
 
-  <div class="section-title">
-    <h2>Skills & Expertise</h2>
-    <p>
-      Software development, cloud technologies, automation, digital advertising support,
-      and professional competencies.
-    </p>
+    <div class="skills-container">
+      <div class="skill-card reveal">
+        <h3><i class="fas fa-laptop-code"></i> Software Development</h3>
+        <div class="skill-item"><div class="skill-info"><span>Java Spring Boot</span><span class="pct" data-count="92">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="92"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>VB.NET</span><span class="pct" data-count="95">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="95"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>React JS</span><span class="pct" data-count="75">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="75"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>SQL Server</span><span class="pct" data-count="93">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="93"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>MySQL Database</span><span class="pct" data-count="95">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="95"></div></div></div>
+      </div>
+
+      <div class="skill-card reveal d1">
+        <h3><i class="fas fa-cloud"></i> Cloud, Data &amp; Automation</h3>
+        <div class="skill-item"><div class="skill-info"><span>AWS</span><span class="pct" data-count="80">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="80"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>GitHub</span><span class="pct" data-count="90">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="90"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Power BI</span><span class="pct" data-count="85">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="85"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Power Automate</span><span class="pct" data-count="85">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="85"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Arduino Development</span><span class="pct" data-count="90">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="90"></div></div></div>
+      </div>
+
+      <div class="skill-card reveal d2">
+        <h3><i class="fas fa-user-gear"></i> Professional Skills</h3>
+        <div class="skill-item"><div class="skill-info"><span>Technical Troubleshooting</span><span class="pct" data-count="95">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="95"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>API Error Analysis</span><span class="pct" data-count="92">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="92"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Meta Pixel &amp; Conversion Tracking</span><span class="pct" data-count="90">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="90"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Google Ads Support</span><span class="pct" data-count="88">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="88"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Problem Solving</span><span class="pct" data-count="95">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="95"></div></div></div>
+        <div class="skill-item"><div class="skill-info"><span>Customer Communication</span><span class="pct" data-count="95">0%</span></div><div class="skill-bar"><div class="skill-progress" data-width="95"></div></div></div>
+      </div>
+    </div>
   </div>
-
-  <div class="skills-container">
-
-    <!-- BOX 1 : SOFTWARE DEVELOPMENT -->
-
-    <div class="skill-card">
-      <h3>Software Development</h3>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Java Spring Boot</span>
-          <span>92%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:92%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>VB.NET</span>
-          <span>95%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:95%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>React JS</span>
-          <span>75%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:75%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>SQL Server</span>
-          <span>93%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:93%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>MySQL Database</span>
-          <span>95%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:95%"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- BOX 2 : CLOUD & AUTOMATION -->
-
-    <div class="skill-card">
-      <h3>Cloud, Data & Automation</h3>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>AWS</span>
-          <span>80%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:80%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>GitHub</span>
-          <span>90%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:90%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Power BI</span>
-          <span>85%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:85%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Power Automate</span>
-          <span>85%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:85%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Arduino Development</span>
-          <span>90%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:90%"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- BOX 3 : PROFESSIONAL SKILLS -->
-
-    <div class="skill-card">
-      <h3>Professional Skills</h3>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Technical Troubleshooting</span>
-          <span>95%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:95%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>API Error Analysis</span>
-          <span>92%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:92%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Meta Pixel & Conversion Tracking</span>
-          <span>90%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:90%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Google Ads Support</span>
-          <span>88%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:88%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Problem Solving</span>
-          <span>95%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:95%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-info">
-          <span>Customer Communication</span>
-          <span>95%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-progress" style="width:95%"></div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
 </section>
 
-<!-- =========================================
-WORK EXPERIENCE SECTION
-========================================= -->
-
-<section class="section" id="experience">
-
-  <div class="section-title">
-    <h2>Work Experience</h2>
-    <p>
-      Professional experience from customer service,
-      HR operations, manufacturing systems,
-      and enterprise application development.
-    </p>
-  </div>
-
-  <div class="timeline">
-
-    <!-- EXPERIENCE 1 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2017 - 2019
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Service Crew</h3>
-
-        <h4>Golden Arches Development Corporation</h4>
-
-        <p>
-          Worked as a working student while studying in college.
-          Assisted customers and handled fast-paced restaurant operations.
-        </p>
-
-      </div>
-
+<!-- ================= EXPERIENCE ================= -->
+<section class="section alt" id="experience">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <div class="kicker">// career path</div>
+      <h2>Work <span>Experience</span></h2>
+      <p>Professional experience from customer service, HR operations, manufacturing systems, and enterprise application development.</p>
     </div>
 
-    <!-- EXPERIENCE 2 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2019
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Graphic Designer</h3>
-
-        <h4>ACO / DFD Advertising</h4>
-
-        <p>
-          Designed promotional materials, banners,
-          and digital advertisements for Shopee and Lazada campaigns.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- EXPERIENCE 3 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2019 - 2020
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>HR Admin / Recruitment Staff</h3>
-
-        <h4>Service Resources Inc.</h4>
-
-        <p>
-          Facilitated recruitment process, handled HRIS encoding,
-          employee concerns, and manpower coordination.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- EXPERIENCE 4 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2020 - 2022
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Direct IT Developer</h3>
-
-        <h4>Furukawa Automotive Systems</h4>
-
-        <p>
-          Developed production monitoring systems,
-          automation applications, manufacturing tools,
-          and enterprise desktop applications.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- EXPERIENCE 5 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2022 - 2025
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Application Developer Analyst</h3>
-
-        <h4>Accenture Philippines</h4>
-
-        <p>
-          Developed enterprise systems using Java Spring Boot,
-          backend APIs, database integration,
-          testing, and business analysis.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- EXPERIENCE 6 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2025 - 2026
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Application Developer Sr. Analyst</h3>
-
-        <h4>Accenture Japan Ltd. Yokohama Japan</h4>
-
-        <p>
-          Global Career Program (GCP) support engineer handling
-          enterprise application systems,
-          production support, and international client projects.
-        </p>
-
-      </div>
-
-    </div>
-<!-- EXPERIENCE 7 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2026 - Present
-      </div>
-
-      <div class="timeline-content">
-
+    <div class="timeline">
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2026 - Present</span>
         <h3>Sr. Advisor II, Technical Support</h3>
-
         <h4>Concentrix</h4>
-
-        <p>
-          Provide technical support to advertisers by troubleshooting Meta Pixel, Conversions API (CAPI), Google Ads tracking and conversion issues, diagnosing API and integration errors, assisting with campaign management in Meta Ads Manager, guiding customers through technical solutions, investigating logs and account configurations to identify root causes, and escalating complex issues to engineering teams when necessary.
-        </p>
-
+        <p>Provide technical support to advertisers by troubleshooting Meta Pixel, Conversions API (CAPI), Google Ads tracking and conversion issues, diagnosing API and integration errors, assisting with campaign management in Meta Ads Manager, guiding customers through technical solutions, investigating logs and account configurations to identify root causes, and escalating complex issues to engineering teams when necessary.</p>
       </div>
 
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2025 - 2026</span>
+        <h3>Application Developer Sr. Analyst</h3>
+        <h4>Accenture Japan Ltd. — Yokohama, Japan</h4>
+        <p>Global Career Program (GCP) support engineer handling enterprise application systems, production support, and international client projects.</p>
+      </div>
+
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2022 - 2025</span>
+        <h3>Application Developer Analyst</h3>
+        <h4>Accenture Philippines</h4>
+        <p>Developed enterprise systems using Java Spring Boot, backend APIs, database integration, testing, and business analysis.</p>
+      </div>
+
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2020 - 2022</span>
+        <h3>Direct IT Developer</h3>
+        <h4>Furukawa Automotive Systems</h4>
+        <p>Developed production monitoring systems, automation applications, manufacturing tools, and enterprise desktop applications.</p>
+      </div>
+
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2019 - 2020</span>
+        <h3>HR Admin / Recruitment Staff</h3>
+        <h4>Service Resources Inc.</h4>
+        <p>Facilitated recruitment process, handled HRIS encoding, employee concerns, and manpower coordination.</p>
+      </div>
+
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2019</span>
+        <h3>Graphic Designer</h3>
+        <h4>ACO / DFD Advertising</h4>
+        <p>Designed promotional materials, banners, and digital advertisements for Shopee and Lazada campaigns.</p>
+      </div>
+
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2017 - 2019</span>
+        <h3>Service Crew</h3>
+        <h4>Golden Arches Development Corporation</h4>
+        <p>Worked as a working student while studying in college. Assisted customers and handled fast-paced restaurant operations.</p>
+      </div>
     </div>
   </div>
-
 </section>
 
-<!-- =========================================
-EDUCATION SECTION
-========================================= -->
-
+<!-- ================= EDUCATION ================= -->
 <section class="section" id="education">
-
-  <div class="section-title">
-    <h2>Education</h2>
-    <p>
-      Academic background in Information Technology
-      and system development.
-    </p>
-  </div>
-
-  <div class="timeline">
-
-    <!-- EDUCATION 1 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2011 - 2015
-      </div>
-
-      <div class="timeline-content">
-
-        <h3>Gov. Feliciano Leviste Memorial National High School</h3>
-
-        <p>
-          Completed secondary education.
-        </p>
-
-      </div>
-
+  <div class="wrap">
+    <div class="section-title reveal">
+      <div class="kicker">// background</div>
+      <h2>Edu<span>cation</span></h2>
+      <p>Academic background in Information Technology and system development.</p>
     </div>
 
-    <!-- EDUCATION 2 -->
-
-    <div class="timeline-card">
-
-      <div class="timeline-date">
-        2015 - 2019
-      </div>
-
-      <div class="timeline-content">
-
+    <div class="timeline">
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2015 - 2019</span>
         <h3>Bachelor of Science in Information Technology</h3>
-
         <h4>Lemery Colleges</h4>
-
-        <p>
-          Thesis Project:
-          Motorcycle Starter using RFID with Motorcycle Alarm.
-          Main System Developer.
-        </p>
-
+        <p>Thesis Project: Motorcycle Starter using RFID with Motorcycle Alarm. Main System Developer.</p>
       </div>
 
+      <div class="timeline-card reveal">
+        <span class="timeline-date">2011 - 2015</span>
+        <h3>Gov. Feliciano Leviste Memorial National High School</h3>
+        <p>Completed secondary education.</p>
+      </div>
     </div>
-
   </div>
-
-</section>
-<!-- =========================================
- PROJECTS SECTION
-========================================= -->
-
-<section class="section" id="projects">
-<div class="section-title">
-
-<h2>Featured Projects</h2>
-
-<p>
-Enterprise systems, automation tools,
-and production applications developed professionally.
-</p>
-
-</div>
-<div class="projects-grid">
-
-<!-- PROJECT 1 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/JIG_logIN.png" alt="Jig Alignment Detection System">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>MySQL</span>
-<span>Arduino</span>
-</div>
-
-<h3>Jig Alignment Detection System</h3>
-
-<p>
-Production monitoring system used to detect
-harness alignment automatically in manufacturing.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 2 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/PEdocs.png" alt="PE Document Viewer">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>SQL Server</span>
-</div>
-
-<h3>PE Document Viewer</h3>
-
-<p>
-Engineering document management system
-for easy searching and document access.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 3 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/Capture.png" alt="Employee Masterfile">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>MySQL</span>
-</div>
-
-<h3>Employee Masterfile</h3>
-
-<p>
-Employee information monitoring and upload system
-for HR and production operations.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 4 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/fabworks.png" alt="Fabrication Work Order">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>SQL Database</span>
-</div>
-
-<h3>Fabrication Work Order</h3>
-
-<p>
-Work order request and monitoring platform
-used in fabrication department.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 5 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/machine.png" alt="Machine Running Time Record">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>Arduino</span>
-<span>VB.NET</span>
-</div>
-
-<h3>Machine Running Time Record</h3>
-
-<p>
-Machine downtime and production runtime monitoring system
-with real-time tracking.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 6 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/machinery.png" alt="Machinery Jig Production System">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>MySQL</span>
-</div>
-
-<h3>Machinery Jig Production System</h3>
-
-<p>
-Production monitoring platform
-used for machinery department outputs.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 7 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/parts_picking.png" alt="Parts Picking System">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>Arduino</span>
-<span>VB.NET</span>
-</div>
-
-<h3>Parts Picking System</h3>
-
-<p>
-Production support system designed
-to reduce wrong parts and customer complaints.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 8 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/QA_IQC_System_LOG_in.png" alt="IQC QA System">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>Quality Assurance</span>
-</div>
-
-<h3>IQC / QA System</h3>
-
-<p>
-Incoming quality inspection system
-for manufacturing parts monitoring.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 9 -->
-
-<div class="project-card">
-
-<div class="project-image">
-<img src="images/TRDsam.png" alt="TRD Backup">
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>VB.NET</span>
-<span>Backup System</span>
-</div>
-
-<h3>TRD Backup System</h3>
-
-<p>
-Automated backup platform for securing
-important production machine data.
-</p>
-
-</div>
-
-</div>
-
-<!-- PROJECT 9.t -->
-
-<div class="project-card">
-
-<div class="project-icon">
-    <i class="fas fa-mobile-alt"></i>
-</div>
-
-<div class="project-content">
-
-<div class="project-tags">
-<span>Android</span>
-<span>JAVA API</span>
-<span>SQL</span>
-<span>Geo Mapping</span>
-<span>EMAIL JS</span>
-</div>
-
-<h3>BayaniAct</h3>
-
-<p>
-Systemized system to the barangay for requesting public documents and repoting incidents this system uses geomapping for incident reporting and EmailJS for email notification .
-</p>
-
-</div>
-
-</div>
-<!-- =========================================
-AUTOMATION PROJECTS WITH ICON DESIGN
-========================================= -->
-
-<!-- PROJECT 10 -->
-
-<div class="project-card">
-
-  <div class="project-icon">
-    <i class="fas fa-envelope-open-text"></i>
-  </div>
-
-  <div class="project-content">
-
-    <div class="project-tags">
-      <span>Power Automate</span>
-      <span>Outlook</span>
-      <span>Automation</span>
-      <span>Microsoft Teams</span>
-    </div>
-
-    <h3>Automated Email Monitoring & Escalation System</h3>
-
-    <p>
-      Developed an automated email monitoring workflow using
-      Microsoft Power Automate that detects critical client emails
-      in real-time and automatically escalates issues to support teams
-      and stakeholders for faster response and resolution.
-    </p>
-
-  </div>
-
-</div>
-
-<!-- PROJECT 11 -->
-
-<div class="project-card">
-
-  <div class="project-icon">
-    <i class="fas fa-database"></i>
-  </div>
-
-  <div class="project-content">
-
-    <div class="project-tags">
-      <span>SQL Server</span>
-      <span>Power Automate</span>
-      <span>Microsoft Teams</span>
-      <span>Monitoring</span>
-    </div>
-
-    <h3>Daily SQL Monitoring & Teams Notification Automation</h3>
-
-    <p>
-      Created an automated SQL monitoring solution that executes
-      scheduled database health checks and sends real-time
-      Microsoft Teams notifications to maintenance teams
-      for proactive monitoring and issue handling.
-    </p>
-
-  </div>
-
-</div>
-
-<!-- PROJECT 12 -->
-
-<div class="project-card">
-
-  <div class="project-icon">
-    <i class="fas fa-robot"></i>
-  </div>
-
-  <div class="project-content">
-
-    <div class="project-tags">
-      <span>Power Automate</span>
-      <span>Email Bot</span>
-      <span>Enterprise Support</span>
-      <span>Automation</span>
-    </div>
-
-    <h3>Quarterly WBS Reminder Email Bot</h3>
-
-    <p>
-      Built an automated quarterly email bot that sends reminder
-      notifications to managers for updating WBS reports per group,
-      reducing manual follow-ups and improving compliance tracking.
-    </p>
-
-  </div>
-
-</div>
-
-</div>
-</div>
-
 </section>
 
-<!-- =========================================
- CONTACT SECTION
-========================================= -->
+<!-- ================= PROJECTS ================= -->
+<section class="section alt" id="projects">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <div class="kicker">// selected work</div>
+      <h2>Featured <span>Projects</span></h2>
+      <p>Enterprise systems, automation tools, and production applications developed professionally.</p>
+    </div>
 
+    <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="enterprise">Enterprise Systems</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+      <button class="filter-btn" data-filter="mobile">Mobile &amp; APIs</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/JIG_logIN.png" alt="Jig Alignment Detection System" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>MySQL</span><span>Arduino</span></div>
+          <h3>Jig Alignment Detection System</h3>
+          <p>Production monitoring system used to detect harness alignment automatically in manufacturing.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/PEdocs.png" alt="PE Document Viewer" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>SQL Server</span></div>
+          <h3>PE Document Viewer</h3>
+          <p>Engineering document management system for easy searching and document access.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/Capture.png" alt="Employee Masterfile" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>MySQL</span></div>
+          <h3>Employee Masterfile</h3>
+          <p>Employee information monitoring and upload system for HR and production operations.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/fabworks.png" alt="Fabrication Work Order" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>SQL Database</span></div>
+          <h3>Fabrication Work Order</h3>
+          <p>Work order request and monitoring platform used in fabrication department.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/machine.png" alt="Machine Running Time Record" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>Arduino</span><span>VB.NET</span></div>
+          <h3>Machine Running Time Record</h3>
+          <p>Machine downtime and production runtime monitoring system with real-time tracking.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/machinery.png" alt="Machinery Jig Production System" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>MySQL</span></div>
+          <h3>Machinery Jig Production System</h3>
+          <p>Production monitoring platform used for machinery department outputs.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/parts_picking.png" alt="Parts Picking System" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>Arduino</span><span>VB.NET</span></div>
+          <h3>Parts Picking System</h3>
+          <p>Production support system designed to reduce wrong parts and customer complaints.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/QA_IQC_System_LOG_in.png" alt="IQC QA System" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>Quality Assurance</span></div>
+          <h3>IQC / QA System</h3>
+          <p>Incoming quality inspection system for manufacturing parts monitoring.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="enterprise">
+        <div class="project-image"><img src="https://aisoncabusay.github.io/aisoncabusay/images/TRDsam.png" alt="TRD Backup" loading="lazy"></div>
+        <div class="project-content">
+          <div class="project-tags"><span>VB.NET</span><span>Backup System</span></div>
+          <h3>TRD Backup System</h3>
+          <p>Automated backup platform for securing important production machine data.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="mobile">
+        <div class="project-icon"><i class="fas fa-mobile-screen"></i></div>
+        <div class="project-content">
+          <div class="project-tags"><span>Android</span><span>Java API</span><span>SQL</span><span>Geo Mapping</span><span>EmailJS</span></div>
+          <h3>BayaniAct</h3>
+          <p>Systemized system to the barangay for requesting public documents and reporting incidents — this system uses geomapping for incident reporting and EmailJS for email notification.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="automation">
+        <div class="project-icon"><i class="fas fa-envelope-open-text"></i></div>
+        <div class="project-content">
+          <div class="project-tags"><span>Power Automate</span><span>Outlook</span><span>Automation</span><span>Microsoft Teams</span></div>
+          <h3>Automated Email Monitoring &amp; Escalation System</h3>
+          <p>Developed an automated email monitoring workflow using Microsoft Power Automate that detects critical client emails in real-time and automatically escalates issues to support teams and stakeholders for faster response and resolution.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="automation">
+        <div class="project-icon"><i class="fas fa-database"></i></div>
+        <div class="project-content">
+          <div class="project-tags"><span>SQL Server</span><span>Power Automate</span><span>Microsoft Teams</span><span>Monitoring</span></div>
+          <h3>Daily SQL Monitoring &amp; Teams Notification Automation</h3>
+          <p>Created an automated SQL monitoring solution that executes scheduled database health checks and sends real-time Microsoft Teams notifications to maintenance teams for proactive monitoring and issue handling.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="automation">
+        <div class="project-icon"><i class="fas fa-robot"></i></div>
+        <div class="project-content">
+          <div class="project-tags"><span>Power Automate</span><span>Email Bot</span><span>Enterprise Support</span><span>Automation</span></div>
+          <h3>Quarterly WBS Reminder Email Bot</h3>
+          <p>Built an automated quarterly email bot that sends reminder notifications to managers for updating WBS reports per group, reducing manual follow-ups and improving compliance tracking.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
 <section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <div class="kicker">// let&apos;s work together</div>
+      <h2>Contact <span>Me</span></h2>
+      <p>Open for opportunities in Software Development, IT Systems, Project Management, and Enterprise Application Support.</p>
+    </div>
 
-<div class="contact-box">
+    <div class="contact-box reveal">
+      <div class="contact-info">
+        <div class="ci"><i class="fas fa-envelope"></i> cabusayaison@gmail.com
+          <button class="copy-btn" id="copyEmail" title="Copy email" aria-label="Copy email address"><i class="fas fa-copy"></i></button>
+        </div>
+        <div class="ci"><i class="fas fa-phone"></i> +63 976-2425-947</div>
+        <div class="ci"><i class="fab fa-viber"></i> Viber Available</div>
+      </div>
 
-<h2>Contact Me</h2>
+      <h2 style="font-size:1.3rem;margin-bottom:16px">Send Me a Message</h2>
 
-<p>
-Open for opportunities in Software Development,
-IT Systems, Project Management,
-and Enterprise Application Support.
-</p>
+      <!-- EmailJS integration (same service & template as before) -->
+      <form id="contactForm" novalidate>
+        <div class="row2">
+          <div class="input-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" maxlength="80" autocomplete="name">
+          </div>
+          <div class="input-group">
+            <label for="email">Your Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message..." maxlength="2000" required></textarea>
+          <span class="char-count"><span id="charCount">0</span>/2000</span>
+        </div>
+        <!-- honeypot: hidden from humans, catches spam bots -->
+        <div class="hp-field" aria-hidden="true">
+          <label>Leave this empty<input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <button type="submit" id="sendBtn" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+      <!-- Integration end -->
+    </div>
+  </div>
+</section>
 
-<div class="contact-info">
+<!-- ================= FOOTER ================= -->
+<footer>
+  © 2026 <span class="mono">Aison Silan Cabusay</span> Portfolio. All Rights Reserved. &nbsp;·&nbsp; Built with Java-grade discipline ☕
+</footer>
 
-<div>
-<i class="fas fa-envelope"></i>
-cabusayaison@gmail.com
-</div>
-
-<div>
-<i class="fas fa-phone"></i>
-+63 976-2425-947
-</div>
-
-<div>
-<i class="fab fa-viber"></i>
-Viber Available
-</div>
-
-</div>
-
-<p>
-
-<!-- Email Js integration -->
-
-<section id="contact" class="contact">
-    <div class="container">
-
-        <h2>Send Me a Message</h2>
-
-        <form id="contactForm">
-		
-            <div class="input-group">
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Your Email"
-                    required>
-            </div>
-
-            <div class="input-group">
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    placeholder="Write your message..."
-                    required></textarea>
-            </div>
-
-            <button
-                type="submit"
-                id="sendBtn"
-                class="btn btn-primary">
-
-                Send Message
-
-            </button>
-
-        </form>
-
-        <p id="status"></p>
-  </p>
-
+<button id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
 <script>
-const form = document.getElementById("contactForm");
-const btn = document.getElementById("sendBtn");
-const status = document.getElementById("status");
+(function(){
+  "use strict";
 
+  /* ---------- Navbar state + scroll progress + back-to-top ---------- */
+  var nav = document.getElementById('navbar');
+  var toTop = document.getElementById('toTop');
+  var progress = document.getElementById('progressBar');
+  function onScroll(){
+    var y = window.scrollY || 0;
+    nav.classList.toggle('scrolled', y > 30);
+    toTop.classList.toggle('show', y > 600);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
 
-form.addEventListener("submit", function(e){
+  /* ---------- Mobile menu ---------- */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.innerHTML = open ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
+  });
+  links.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.innerHTML = '<i class="fas fa-bars"></i>';
+    }
+  });
 
+  /* ---------- Scrollspy ---------- */
+  var sections = ['home','website','skills','experience','education','projects','contact'];
+  var navAnchors = {};
+  links.querySelectorAll('a').forEach(function(a){ navAnchors[a.getAttribute('href').slice(1)] = a; });
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) {
+        Object.values(navAnchors).forEach(function(a){ a.classList.remove('active'); });
+        var a = navAnchors[en.target.id];
+        if (a) a.classList.add('active');
+      }
+    });
+  }, { rootMargin:'-40% 0px -55% 0px' });
+  sections.forEach(function(id){ var el = document.getElementById(id); if (el) spy.observe(el); });
+
+  /* ---------- Typing effect ---------- */
+  var roles = ['Java Developer', 'Spring Boot Developer', 'Software Engineer', 'Automation Specialist', 'API Troubleshooting Expert'];
+  var typedEl = document.getElementById('typed');
+  var ri = 0, ci = 0, deleting = false;
+  function tick(){
+    var word = roles[ri];
+    typedEl.textContent = word.slice(0, ci);
+    var delay = deleting ? 42 : 82;
+    if (!deleting && ci === word.length) { delay = 1700; deleting = true; }
+    else if (deleting && ci === 0) { deleting = false; ri = (ri + 1) % roles.length; delay = 350; }
+    ci += deleting ? -1 : 1;
+    setTimeout(tick, delay);
+  }
+  tick();
+
+  /* ---------- Reveal on scroll + skill bars + counters ---------- */
+  function animateCount(el, target, suffix){
+    var start = null, dur = 1300;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + (suffix || '');
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var revealIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      en.target.classList.add('visible');
+      en.target.querySelectorAll('.skill-progress').forEach(function(bar){
+        bar.style.width = bar.getAttribute('data-width') + '%';
+      });
+      en.target.querySelectorAll('.pct').forEach(function(p){
+        animateCount(p, parseInt(p.getAttribute('data-count'), 10), '%');
+      });
+      en.target.querySelectorAll('.counter').forEach(function(c){
+        animateCount(c, parseInt(c.getAttribute('data-target'), 10), '');
+      });
+      revealIO.unobserve(en.target);
+    });
+  }, { threshold: .18 });
+  document.querySelectorAll('.reveal, .stat').forEach(function(el){ revealIO.observe(el); });
+
+  /* ---------- Project filter ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !show);
+        if (show) { card.classList.add('visible'); }
+      });
+    });
+  });
+
+  /* ---------- Copy email ---------- */
+  var copyBtn = document.getElementById('copyEmail');
+  copyBtn.addEventListener('click', function(){
+    var email = 'cabusayaison@gmail.com';
+    function done(){
+      copyBtn.innerHTML = '<i class="fas fa-check"></i>';
+      setTimeout(function(){ copyBtn.innerHTML = '<i class="fas fa-copy"></i>'; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done).catch(done);
+    } else { done(); }
+  });
+
+  /* ---------- TikTok Pixel events (safe if the pixel is blocked) ---------- */
+  function ttqTrack(eventName, params){
+    try { if (window.ttq && typeof window.ttq.track === 'function') { window.ttq.track(eventName, params || {}); } } catch (e) { /* never break the page for analytics */ }
+  }
+  var visitBtn = document.getElementById('visitSiteBtn');
+  if (visitBtn) {
+    visitBtn.addEventListener('click', function(){
+      ttqTrack('ClickButton', { content_name: 'Visit ASCJC Technology Website' });
+    });
+  }
+
+  /* ---------- Contact form (EmailJS) ---------- */
+  var form = document.getElementById('contactForm');
+  var btn = document.getElementById('sendBtn');
+  var status = document.getElementById('status');
+  var msgBox = document.getElementById('message');
+  var charCount = document.getElementById('charCount');
+  var lastSent = 0;
+
+  msgBox.addEventListener('input', function(){ charCount.textContent = msgBox.value.length; });
+
+  function setStatus(text, cls){
+    status.textContent = text;   /* textContent = no HTML injection */
+    status.className = cls || '';
+  }
+
+  form.addEventListener('submit', function(e){
     e.preventDefault();
 
+    /* honeypot: real users never fill this */
+    if (document.getElementById('company').value) { return; }
+
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var message = msgBox.value.trim();
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      setStatus('Please enter a valid email address.', 'err'); return;
+    }
+    if (message.length < 10) {
+      setStatus('Please write a message of at least 10 characters.', 'err'); return;
+    }
+    var now = Date.now();
+    if (now - lastSent < 30000) {
+      setStatus('Please wait a few seconds before sending another message.', 'err'); return;
+    }
+
     btn.disabled = true;
-    btn.innerHTML = "Sending...";
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+    setStatus('', '');
 
     emailjs.send(
-        "service_emx60zi",
-        "template_x9umybs",
-        {
-            from_email: document.getElementById("email").value,
-            message: document.getElementById("message").value
-        }
-    )
-
-    .then(function(){
-
-        status.innerHTML = "✅ Your message has been sent successfully!";
-
-        form.reset();
-
-        btn.disabled = false;
-        btn.innerHTML = "Send Message";
-
-    })
-
-    .catch(function(error){
-
-        console.error(error);
-
-        status.innerHTML = "❌ Failed to send message.";
-
-        btn.disabled = false;
-        btn.innerHTML = "Send Message";
-
+      'service_emx60zi',
+      'template_x9umybs',
+      {
+        from_name: name,
+        from_email: email,
+        message: message
+      }
+    ).then(function(){
+      lastSent = Date.now();
+      ttqTrack('Lead', { content_name: 'Portfolio Contact Form' });
+      setStatus('✅ Your message has been sent successfully! I will get back to you soon.', 'ok');
+      form.reset();
+      charCount.textContent = '0';
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+    }).catch(function(error){
+      console.error('EmailJS error:', error);
+      setStatus('❌ Failed to send message. Please email me directly at cabusayaison@gmail.com', 'err');
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
     });
-
-});
+  });
+})();
 </script>
-
-<!-- Integration end -->
-</div>
-  </div>
-</section>
-
-<!-- =========================================
- FOOTER
-========================================= -->
-
-<footer>
-© 2026 Aison Silan Cabusay Portfolio. All Rights Reserved.
-</footer>
 
 </body>
 </html>
